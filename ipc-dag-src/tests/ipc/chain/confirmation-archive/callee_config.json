@@ -1,0 +1,6 @@
+{
+    "self_fifo": "0x7eee",
+    "prev_fifo": "0x6eee",
+    "next_fifo": "0x8eee",
+    "hasNext": true
+}
